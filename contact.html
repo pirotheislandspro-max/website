@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Contact</title>
+</head>
+<body>
+    <nav><a style="margin-right: 30px; border-radius: 20px"href="index.html">Home</a><a href="Menu.html">Menu</a></nav>
+
+    
+    <p style="margin: 50px auto; text-align: center; background-color: red; max-width: 60px; border-radius: 20px; padding:10px; font: bolder; font-weight: bolder; box-shadow: 0 0 20px white; border: solid black">Contact</p>
+    <p style="text-align: center;">Naam: Thibo</p>
+    <p style="text-align:center;">Telefoonnummer: +32 467 01 68 28</p>
+    <p style="text-align: center;">Tijd om deze website te bouwen Langer dan 5 uur</p>
+    <hr>
+
+    <h2 style="background-color:red; text-align: center; max-width:300px; margin: 50px auto; border-radius: 20px; border: 4px solid black; box-shadow: 0 0 30px red; box-shadow: 0 0 50px white;">💐 Fijne Moederdag!</h2>
+
+    <script>
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.textContent = '💖';
+      heart.style.left = Math.random() * window.innerWidth + 'px';
+      heart.style.top = Math.random() * window.innerHeight + 'px';
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 4000);
+    }
+
+    // Herhaal elke 500ms
+    setInterval(createHeart, 500);
+  </script>
+
+  
+
+</body>
+</html>

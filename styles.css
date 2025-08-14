@@ -1,0 +1,77 @@
+h1 {
+    background: red;
+    color: rgb(255, 255, 255);
+    font: bolder;
+    max-width: 300px;
+    padding: 5px;
+    border-radius: 20px;
+    text-shadow: 0 0 10px black;;
+    border: solid black 5px;
+    box-shadow: 0 0 20px rgb(255, 255, 255);
+    margin: 50px auto;
+    text-align: center;
+}
+
+body {
+    color: orange;
+    background-color: brown;
+}
+
+.Home {
+    text-align: center;
+    font: bolder;
+    font-size: larger;
+    background:black;
+    max-width: 100px;
+    margin-left: 20px;
+    border-radius: 20px;
+    padding: 4px;
+    border: solid red;
+    box-shadow: 0 0 10px white;
+}
+
+a {
+    background-color: white;
+}
+
+nav {
+    border-color: red 2px;
+    text-align:center;
+    background-color: black;
+    border-top-width: 30px;
+    padding: 4px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px white;
+}
+
+.welkom {
+    border-radius: 20px;
+    background-color: white;
+    max-width: 300px;
+    margin: 50px auto;
+}
+
+hr {
+    color: black;
+    font-size: large;
+}
+
+
+
+    .heart {
+      position: absolute;
+      color: #ff69b4;
+      font-size: 2em;
+      animation: floatUp 3s ease-out forwards;
+    }
+
+    @keyframes floatUp {
+      0% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+      100% {
+        opacity: 0;
+        transform: translateY(-200px) scale(1.5);
+      }
+    }
